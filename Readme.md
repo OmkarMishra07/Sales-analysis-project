@@ -80,8 +80,9 @@ The final Power BI report Sales_analytics.pbix includes:
 
 🚀 How to Run
 1️⃣ Clean the Data
+```python
 python Data_cleaning.py
-
+```
 2️⃣ Open Power BI Report
 
 Launch Power BI Desktop
