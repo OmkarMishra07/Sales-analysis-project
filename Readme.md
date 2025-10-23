@@ -28,7 +28,7 @@ This analysis combines multiple data sources — including **Sales Orders**, **C
 
 ## 🧹 Data Cleaning Steps
 
-Python script: [`Data_cleaning.py`](Data_cleaning.py)
+Python script: [`Data_cleaning.py`](/Data_cleaning/Data_cleaning.py)
 
 Key operations performed:
 1. Loaded multiple sheets from the Excel dataset using `pandas.read_excel()`
