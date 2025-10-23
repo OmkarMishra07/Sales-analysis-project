@@ -55,6 +55,7 @@ df = df.merge(df_customers, how='left', left_on='Customer Name Index', right_on=
 df = df.merge(df_products, how='left', left_on='Product Description Index', right_on='Index')
 df = df.drop(columns=[col for col in df.columns if col.endswith('_y')])
 df = df.rename(columns=lambda x: x[:-2] if x.endswith('_x') else x)
+```
 📈 Power BI Dashboard
 The final Power BI report Sales_analytics.pbix includes:
 
